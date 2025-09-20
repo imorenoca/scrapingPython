@@ -26,3 +26,6 @@ bibliotecas, el ejecutable lo contiene todo para su ejecución en Windows.
 Un interesante proyecto puede ser realizar un ejecutable en Java, o en otro
 lenguaje, para que pese menos.  
 
+---
+Se asocia correo electrónico correcto a cuenta de Github
+
